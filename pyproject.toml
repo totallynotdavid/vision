@@ -6,9 +6,9 @@ readme = "readme.md"
 requires-python = ">=3.14"
 
 dependencies = [
-  "numpy>=2.5.4,<3",
+  "numpy>=2.5.5,<3",
   "shapely>=2.2.0,<3", # Rotated IoU geometry.
-  "opencv-python-headless>=5.0.0.93", # OBB conversion, drawing, image IO.
+  "opencv-python-headless>=5.1.0.95", # OBB conversion, drawing, image IO.
   "pandas>=3.1.1", # CSV inputs and run logs.
   "omegaconf>=2.4.0", # Dotlist overrides and config composition.
   "scipy>=1.18.1", # Hungarian matching for tracking.
@@ -17,7 +17,7 @@ dependencies = [
 [project.optional-dependencies]
 # Training extras pull torch and expect a GPU.
 train = [
-  "ultralytics>=8.4.211", # YOLO26-OBB backend.
+  "ultralytics>=8.4.216", # YOLO26-OBB backend.
   "sahi>=0.14.0", # Tiled inference.
 ]
 
@@ -26,9 +26,9 @@ dev = [
   "mypy>=2.4.1",
   "pandas-stubs>=3.1.0",
   "pytest>=9.2.0",
-  "ruff>=0.17.5",
+  "ruff>=0.17.6",
   "scipy-stubs>=1.18.0",
-  "types-shapely>=2.1.0.20261030",
+  "types-shapely>=2.2.0.20261117",
 ]
 
 [build-system]
