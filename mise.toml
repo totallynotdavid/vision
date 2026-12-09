@@ -3,6 +3,10 @@ python = "3.15.2"
 uv = "0.13.7"
 oxfmt = "0.78.0"
 
+[env]
+# uv takes the Python on PATH, which mise puts first, and never one it manages.
+UV_PYTHON_PREFERENCE = "only-system"
+
 [tasks.install]
 description = "Install Python dependencies from uv.lock without resolving"
 run = "uv sync --locked"
