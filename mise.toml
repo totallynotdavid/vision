@@ -3,6 +3,10 @@ python = "3.15.2"
 uv = "0.13.7"
 oxfmt = "0.78.0"
 
+[env]
+# uv uses the Python mise pins instead of downloading its own.
+UV_PYTHON = { value = "{{ tools.python.path }}", tools = true }
+
 [tasks.install]
 description = "Install Python dependencies from uv.lock without resolving"
 run = "uv sync --locked"
